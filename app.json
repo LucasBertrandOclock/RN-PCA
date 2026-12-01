@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "À table",
+    "slug": "a-table-drive",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "web": { "bundler": "metro" },
+    "android": { "package": "fr.atable.drive" },
+    "ios": { "bundleIdentifier": "fr.atable.drive" }
+  }
+}
